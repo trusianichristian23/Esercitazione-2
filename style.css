@@ -1,0 +1,97 @@
+        .header {
+            background-color: #232f3e;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header img {
+            width: 120px;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .top-nav {
+            background-color: #232f3e;
+            color: white;
+            padding: 10px 20px;
+            font-size: 14px;
+        }
+
+        .top-nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+
+        .holiday-banner {
+            background-color: #f08804;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-weight: bold;
+        }
+
+        .gift-guides {
+            background-color: #1b5f57;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .grid-section {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        .grid-item {
+            flex: 1;
+            min-width: 200px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 15px;
+        }
+
+        .grid-item img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .large-banner {
+            width: 100%;
+            padding: 20px;
+        }
+
+        .large-banner img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .footer {
+            background-color: #232f3e;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .footer img {
+            width: 120px;
+        }
+
+        .back-top {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .back-top a {
+            text-decoration: none;
+            color: #0066c0;
+        }
